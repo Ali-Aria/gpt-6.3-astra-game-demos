@@ -1,6 +1,8 @@
-# 阿梨的游戏 Demo 合集
+# GPT-6.3 Astra 游戏 Demo 合集
 
-在失重货舱里送一件快递，开着末班车爬上大厦，或沿海岸公路追一场日落。三款游戏都用 Godot 和 Blender 制作，可以下载试玩，也可以打开工程看它们是怎么做的。
+**这里的每一款游戏都由 GPT-6.3 Astra 使用 Godot 和 Blender 制作。** 每款游戏都附有阿梨写给模型的提示词、完整工程和 Windows 试玩包。
+
+你可以在失重货舱里送一件快递，开着末班车爬上大厦，或沿海岸公路追一场日落。
 
 **Windows 64 位玩家**直接点下表的 ZIP，完整解压后双击游戏程序。无需安装 Godot 或 Blender。
 
@@ -40,4 +42,4 @@
 
 [![暮湾的盐风海崖，落日照亮 17 号公路](https://raw.githubusercontent.com/Ali-Aria/sunset-run/main/media/coast.png)](https://github.com/Ali-Aria/sunset-run)
 
-[回到下载列表](#阿梨的游戏-demo-合集)
+[回到下载列表](#gpt-63-astra-游戏-demo-合集)
